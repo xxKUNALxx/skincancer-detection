@@ -1,0 +1,21 @@
+# Data
+dataset/
+processed_data/
+outputs/
+test_paths.py
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+
+# Jupyter Notebooks
+.ipynb_checkpoints
+
+# OS
+.DS_Store
+Thumbs.db
